@@ -3,7 +3,9 @@
   "version": "1.0.0",
   "description": "Playwright e2e testing with mcp and openai",
   "main": "index.js",
-  "scripts": {},
+  "scripts": {
+    "demo" : "npx playwright test tests/demo/mytest.spec.ts --headed"
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",
