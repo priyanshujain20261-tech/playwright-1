@@ -2,15 +2,31 @@
   "name": "playwright-1",
   "version": "1.0.0",
   "description": "Playwright e2e testing with mcp and openai",
+  "type": "module",
   "main": "index.js",
   "scripts": {
-    "demo" : "npx playwright test tests/demo/mytest.spec.ts --headed"
+    "demo": "npx playwright test tests/demo/mytest.spec.ts --headed",
+    "demo:tag": "npx playwright test --grep @smoke --headed",
+    "pw_basic_cap": "npx playwright test tests/demo/pw.basic.cap.make.apptmnt.spec.ts --headed",
+    "login": "npx playwright test tests/functional/login.spec.ts",
+    "ele-hnd": "npx playwright test tests/demo/ele-hand.make.apptmnt.spec.ts --headed",
+    "inventory": "npx playwright test tests/functional/inventory.spec.ts",
+    "make-apt": "npx playwright test tests/functional/make.apptmnt.spec.ts --headed",
+    "test2": "npx playwright test tests/functional/test2.spec.ts --headed",
+    "test:e2e": "npx playwright test tests/e2e/nopcommerce.e2e.spec.ts --headed"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "devDependencies": {
-    "@playwright/test": "^1.59.0",
-    "@types/node": "^25.5.0"
+    "@playwright/test": "^1.59.1",
+    "@types/node": "^25.5.2",
+    "allure-commandline": "^2.38.1",
+    "allure-playwright": "^3.7.0",
+    "chalk": "^5.6.2",
+    "typescript": "^6.0.2"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.1"
   }
 }

@@ -1,0 +1,1 @@
+[{"uid":"4a5e40e20b8482ff","name":"should make an appointment with non-default values","time":{"start":1775630967044,"stop":1775630974493,"duration":7449},"status":"passed","severity":"normal"},{"uid":"84d7e674392e13d8","name":"Should login successfully","time":{"start":1775567110902,"stop":1775567117307,"duration":6405},"status":"passed","severity":"normal"}]
